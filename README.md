@@ -1,4 +1,6 @@
-# Matias Maher — Data Engineer
+# Matias Maher
+
+Data Engineer | ETL, Data Integration, Data Quality & Automation | Python · SQL | Automotive domain · Computer Vision Dataset Engineering
 
 [English](README.md) · [Español](README.es.md) · [Portfolio](https://matiasmaher78.github.io/)
 
@@ -22,23 +24,23 @@ I collected and checked vehicle specifications across technical sources and prep
 
 I brought outsourced weekly pricing research in-house with a Python/Pandas ETL using curl_cffi, BeautifulSoup and P5/P95 filtering. I owned development, tests and handover. The original pipeline processed **250–300 products weekly in about five hours per batch**, delivering market ranges and listing counts for commercial review.
 
-**Status:** delivered in October 2026; handover documentation records continued weekly use. **Applied:** Python, Pandas, curl_cffi, pytest. **Documented architecture:** SQL, PostgreSQL, Apache Airflow, dbt/dbt-postgres and Azure Data Lake Gen2. The public repository demonstrates the sanitized HTTP core, not the complete business system.
+**Status:** delivered in October 2026; I recorded continued weekly use in my handover documentation. **Stack:** Python · Pandas · curl_cffi · BeautifulSoup · HTTP Web Scraping · ETL · pytest · CLI · XLSX/CSV.
 
 [Portfolio case](https://matiasmaher78.github.io/automation/scripts/2026/01/23/precios-oem.html) · [Public repository](https://github.com/MatiasMaher78/oem-pricing-portfolio)
 
 ### 2. Automotive OEM Validation Automation — professional work
 
-I designed and operated manufacturer-segmented reference screening with Python, Pandas, Playwright and OpenPyXL, including Excel/browser automation, JSONL logging, a CLI and resumable batches. Documented runs processed **4,907 and 2,132 rows**; the latter took **about 4 h 51 min**, with zero recorded errors/timeouts. Search evidence guided human review rather than proving technical compatibility.
+I designed and operated manufacturer-segmented reference screening with Python, Pandas, Playwright and OpenPyXL, including Excel/browser automation, JSONL logging, a CLI and resumable batches. I ran campaigns of **4,907 and 2,132 rows**; the latter took **about 4 h 51 min**, with zero recorded errors/timeouts. Search evidence guided human review rather than proving technical compatibility.
 
-**Status:** implemented and used in historical campaigns. **Documented architecture:** SQL, PySpark/Apache Spark, Azure Databricks, Delta Lake, Azure Data Factory, Azure Batch and ADLS Gen2; these components are not installed by the public demo.
+**Status:** implemented and used in historical campaigns. **Stack:** Python · Pandas · Playwright · OpenPyXL · Excel Automation · Browser Automation · JSONL Logging · CLI · Batch Processing.
 
 [Portfolio case](https://matiasmaher78.github.io/automation/python/scraping/2026/01/21/validacion-oem.html) · [Public repository](https://github.com/MatiasMaher78/oem-validation-portfolio)
 
 ### 3. Historical Sales & Data Quality Dashboard — professional work
 
-I built and presented a **Power BI MVP to management** using ERP Excel exports, Power Query and DAX. I checked source keys and cardinality, then used disconnected dimensions and TREATAS to retain useful filters and drill-down. I related catalogue defects to commercially relevant part families.
+I built and presented a **Power BI MVP to management** using ERP Excel exports, Power Query and DAX. I checked source keys and cardinality, then used disconnected dimensions and TREATAS to retain useful filters and drill-down. I related catalog defects to commercially relevant part families.
 
-**Status:** completed MVP and documented analytical architecture. **Applied:** Power BI, DAX and Power Query. **Documented architecture:** Python/SQL, PySpark, Databricks, Delta Lake, Azure Data Lake Gen2, Apache Airflow and dbt. Public dates, amounts and volumes are transformed demo values.
+**Status:** completed Power BI MVP. **Stack:** Power BI · DAX · Power Query · Excel · Dimensional Modeling · Data Quality.
 
 [Portfolio case](https://matiasmaher78.github.io/powerbi/data-analysis/bi/2026/01/06/dashboard-ventas-historicas-2017-2032.html)
 
@@ -56,30 +58,29 @@ I conceived and built assisted photograph-to-inventory matching and **Dataset Fa
 
 The documented corpus contains **12,539 observations across 161 classes**. A local trial processed **218 image files and generated 12 Excel workbooks, with zero UrlFotos links**. Those results do not establish complete delivery.
 
-**Status:** development and evaluation closed on **December 3, 2026**. I decided not to put this version into production; no commercial validation is claimed.
+**Status:** development and evaluation closed on **December 3, 2026**. I decided not to put this version into production; I keep the source code in a private GitHub repository; I do not claim commercial validation.
 
 [Interactive case and ES/EN documents](https://matiasmaher78.github.io/cv/automation/2026/07/28/autoparts-integrator.html)
 
-## Technology and scope
+## Technologies I used
 
-I distinguish tools applied in implemented components or documented local evaluations from tools assigned to documented architectures. This does not imply that every component ran together or was adopted in production.
+I distinguish the stack of my enterprise systems and independent products from the subset needed to run each public demo.
 
-| Category | Applied in implementations / local evaluations | Documented architecture / workflow |
-|---|---|---|
-| Languages & Data Processing | Python · SQL · Pandas | PySpark · Apache Spark |
-| Data Engineering & Orchestration | ETL | ELT · Apache Airflow · dbt · Azure Data Factory |
-| Cloud & Data Platforms | — | Azure Databricks · Azure Data Lake Gen2 · Azure Batch · Delta Lake |
-| Databases | PostgreSQL · SQLite · Supabase | — |
-| Analytics & Business Intelligence | Power BI · DAX · Power Query | — |
-| Automation & Backend | FastAPI · Playwright · curl_cffi · BeautifulSoup · OpenPyXL | — |
-| Computer Vision & Dataset Engineering | YOLO · ONNX Runtime · OpenCV · OCR* · Human-in-the-Loop | CVAT** |
-| Frontend & Applications | React · TypeScript · Streamlit | — |
-| Software Engineering & Data Quality | Git · GitHub · pytest · Logging · Testing · Data Validation · Documentation | — |
+| Category | Tools and capabilities |
+|---|---|
+| Languages & Data Processing | Python · SQL · Pandas |
+| Data Engineering & Orchestration | ETL |
+| Databases | PostgreSQL · SQLite · Supabase |
+| Analytics & Business Intelligence | Power BI · DAX · Power Query |
+| Automation & Backend | FastAPI · Playwright · curl_cffi · BeautifulSoup · OpenPyXL |
+| Computer Vision & Dataset Engineering | YOLO · ONNX Runtime · OpenCV · CVAT · OCR · Human-in-the-Loop |
+| Frontend & Applications | React · TypeScript · Streamlit |
+| Software Engineering & Data Quality | Git · GitHub · pytest · Logging · Testing · Data Validation · Documentation |
 
-**Scope notes:** OCR was explored in a separate local reference-reading trial. CVAT is part of the documented annotation workflow; I do not present it as a verified production runtime component.
+I used CVAT for dataset annotation. I explored OCR in a separate local reference-reading trial; I do not present it as validated exact-row assignment. My SQL work includes PostgreSQL/Supabase and SQLite persistence and queries in my independent products.
 
 ## Focus and contact
 
-I am seeking remote **Data Engineering** roles involving ETL, data integration, data quality and automation, including Computer Vision data workflows.
+I am based in Argentina and seeking remote **Data Engineering** roles involving ETL, data integration, data quality and automation, including Computer Vision data workflows.
 
 [Portfolio](https://matiasmaher78.github.io/) · [GitHub](https://github.com/MatiasMaher78) · [Contact](mailto:mahermatias@gmail.com)
