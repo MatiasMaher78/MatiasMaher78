@@ -1,6 +1,6 @@
 # Matias Maher
 
-Data Engineer | ETL, integración, calidad de datos y automatización | Python · SQL | Sector automotriz · Ingeniería de datasets de Computer Vision
+Data Engineer | Python · SQL · ETL/ELT · PySpark | Data Integration & Data Quality | Automotive Data & Computer Vision Datasets | Remote
 
 [English](README.md) · [Español](README.es.md) · [Portfolio](https://matiasmaher78.github.io/)
 
